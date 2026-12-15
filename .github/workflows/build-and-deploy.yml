@@ -66,7 +66,6 @@ jobs:
           CHANGED_FILES: ${{ steps.changed_files.outputs.all }}
         run: |
           IS_ECOMPLUS_CD=$(node -p "const f = JSON.parse('${CHANGED_FILES}'); f.length === 1 && f[0] === '.ecomplus.cd.json'");
-          IS_ECOMPLUS_CD=false; # a08 force full build
           if [ $IS_ECOMPLUS_CD != false ]; then
             BUILD_SLUG=$(node -p "require('./.ecomplus.cd.json').slug || false");
             STORE_DOMAIN=$(node -p "require('./content/settings.json').domain || false");
