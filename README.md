@@ -31,5 +31,3 @@ It starts serving site on http://localhost:9100/.
 ```
 npm run build
 ```
-
-<!-- a08 gateway push test 233149 -->
